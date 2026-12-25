@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>feliz navidad</title>
+<meta name="description" content="Una noche de nieve, la luna y fuegos artificiales para los dos.">
+<meta property="og:title" content="feliz navidad">
+<meta property="og:description" content="Una noche de nieve, la luna y fuegos artificiales para los dos.">
+<meta property="og:image" content="cover.jpg">
+<meta property="og:type" content="video.other">
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0b1e; color: #d8d6f2; font: 15px/1.4 ui-monospace, Menlo, Consolas, monospace; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; }
+  .frame { position: relative; height: min(88vh, calc(92vw * 16 / 9)); aspect-ratio: 9 / 16; }
+  video { width: 100%; height: 100%; display: block; border-radius: 10px; background: #000; box-shadow: 0 0 44px #8a7cf033; }
+  #play { position: absolute; inset: 0; border: 0; border-radius: 10px; background: #0b0b1e66; color: #fff; font: inherit;
+          font-size: 18px; letter-spacing: .06em; cursor: pointer; }
+  #s { position: absolute; right: 12px; bottom: 12px; border: 0; border-radius: 999px; padding: 8px 14px;
+       background: #000000aa; color: #fff; font: inherit; cursor: pointer; display: none; }
+  h1 { margin: 0; font-size: 15px; font-weight: normal; letter-spacing: .05em; opacity: .8; }
+  small { font-size: 11px; opacity: .4; }
+</style>
+</head>
+<body>
+  <div class="frame">
+    <video id="v" src="feliz-navidad.mp4" poster="cover.jpg" loop playsinline preload="auto"></video>
+    <button id="play" type="button">▶ toca para ver</button>
+    <button id="s" type="button">🔊 sonido</button>
+  </div>
+  <h1>feliz navidad</h1>
+  <small>pose de referencia: foto de Freepik</small>
+<script>
+  const v = document.getElementById("v"), p = document.getElementById("play"), s = document.getElementById("s");
+  p.onclick = () => { v.muted = false; v.currentTime = 0; v.play(); p.style.display = "none"; s.style.display = "block"; };
+  s.onclick = () => { v.muted = !v.muted; s.textContent = v.muted ? "🔇 sonido" : "🔊 sonido"; };
+</script>
+</body>
+</html>
