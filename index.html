@@ -7,7 +7,7 @@
 <meta name="description" content="Una noche de nieve, la luna y fuegos artificiales para los dos.">
 <meta property="og:title" content="feliz navidad">
 <meta property="og:description" content="Una noche de nieve, la luna y fuegos artificiales para los dos.">
-<meta property="og:image" content="cover.jpg">
+<meta property="og:image" content="cover.jpg?v=2">
 <meta property="og:type" content="video.other">
 <style>
   html, body { margin: 0; height: 100%; background: #0b0b1e; color: #d8d6f2; font: 15px/1.4 ui-monospace, Menlo, Consolas, monospace; }
@@ -20,15 +20,18 @@
        background: #000000aa; color: #fff; font: inherit; cursor: pointer; display: none; }
   h1 { margin: 0; font-size: 15px; font-weight: normal; letter-spacing: .05em; opacity: .8; }
   small { font-size: 11px; opacity: .4; }
+  #dl { color: #fff; text-decoration: none; background: #2c2c64; border-radius: 999px; padding: 10px 20px; font-size: 14px;
+        box-shadow: 0 0 18px #8a7cf044; }
 </style>
 </head>
 <body>
   <div class="frame">
-    <video id="v" src="feliz-navidad.mp4" poster="cover.jpg" loop playsinline preload="auto"></video>
+    <video id="v" src="feliz-navidad.mp4?v=2" poster="cover.jpg?v=2" loop playsinline preload="auto"></video>
     <button id="play" type="button">▶ toca para ver</button>
     <button id="s" type="button">🔊 sonido</button>
   </div>
   <h1>feliz navidad</h1>
+  <a id="dl" href="feliz-navidad.mp4?v=2" download="feliz-navidad.mp4">⬇ descargar video</a>
   <small>pose de referencia: foto de Freepik</small>
 <script>
   const v = document.getElementById("v"), p = document.getElementById("play"), s = document.getElementById("s");
